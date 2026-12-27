@@ -1,9 +1,10 @@
-Envie as cinco imagens para esta pasta com estes nomes exatos:
-character-01.jpg
-character-02.jpg
-character-03.jpg
-character-04.jpg
-character-05.jpg
+Adicione as imagens nesta pasta com estes nomes exatos:
 
-Depois execute: npm run render
-O vídeo será salvo em out/baki-lineup.mp4.
+character-01.png
+character-02.png
+
+A primeira imagem é o guerreiro de cabelo e barba brancos.
+A segunda imagem é o lutador mascarado de armadura vermelha e preta.
+
+Quando tiver mais personagens, eles poderão ser adicionados à sequência.
+O vídeo é renderizado automaticamente pelo GitHub Actions após o envio das imagens.
