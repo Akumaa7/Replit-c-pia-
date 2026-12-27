@@ -1,0 +1,9 @@
+Envie as cinco imagens para esta pasta com estes nomes exatos:
+character-01.jpg
+character-02.jpg
+character-03.jpg
+character-04.jpg
+character-05.jpg
+
+Depois execute: npm run render
+O vídeo será salvo em out/baki-lineup.mp4.
