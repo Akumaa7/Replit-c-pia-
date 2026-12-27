@@ -1,3 +1,4 @@
+// Rebuild after fixing the Actions dependency setup.
 import React from 'react';
 import {AbsoluteFill, Img, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 
