@@ -3,8 +3,8 @@ import {AbsoluteFill, Img, Sequence, interpolate, staticFile, useCurrentFrame} f
 
 // Os arquivos ficam em public/baki/. Novos personagens podem ser adicionados aqui.
 const characters = [
-  'baki/character-01.png',
-  'baki/character-02.png',
+  'baki/1000771260.png',
+  'baki/1000771261.png',
 ];
 
 const FRAMES_PER_CHARACTER = 225;
