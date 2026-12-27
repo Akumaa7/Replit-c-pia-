@@ -4,10 +4,8 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "public/baki/**"
+      - "public/baki/*.png"
       - "src/BakiLineup.tsx"
-      - "package.json"
-      - ".github/workflows/render.yml"
 
 jobs:
   render:
